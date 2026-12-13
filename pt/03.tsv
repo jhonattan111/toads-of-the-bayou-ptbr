@@ -1,0 +1,293 @@
+480	Boas-vindas à Taverna, meu bem! Este é o quartel-general da rebelião.
+489	Que bom ver você de volta, meu bem!
+490	O Bayou não tem piedade, então fico feliz que você tenha voltado sem faltar nenhum pedaço... mas, pelo que ouvi a seu respeito, não me surpreende!
+629	Compre <draw> cartas e descarte <discard>.
+630	Enterrement (substantivo): um funeral. Algo que conhecemos bem demais…
+631	Vevê Enterrement
+632	Ganhe <accuracy> de Precisão e Atire <shoot>.
+633	Atire <shoot>.
+634	Atirar primeiro não importa. O que importa é acertar o alvo.
+635	Vevê Fusil
+636	Ganhe 3 Espinhos.
+637	"Só um agradinho por conta da casa!"
+638	Vevê Lagniappe
+639	Salte sobre uma unidade e Estoque-a causando <stab>.
+640	Macaquerie significa "tolice". Uma descrição perfeita para os planos de Samedi!
+641	Vevê Macaquerie
+642	Salte sobre uma unidade e compre <draw> cartas.
+643	Main (substantivo): palavra cajun para "mão". E é sempre bom ter a melhor delas!
+644	Vevê Main
+645	Empurre-se para longe de uma unidade e Atire nela causando <shoot>.
+646	Uma dança mortal.
+647	Vevê Misère
+648	Puxe um inimigo. Isso empurra você para trás.
+649	Nunca olhe para trás.
+650	Vevê Ostiner
+651	Troque de posição com um inimigo adjacente.
+652	Uma reviravolta bem-vinda na batalha!
+653	Vevê Ouragan
+654	Salte sobre um inimigo. O inimigo é empurrado para a sua casa inicial.
+655	Toda a força de um urso, sem nada da fofura.
+656	Vevê Ours
+657	Empurre uma unidade e tome o lugar dela.
+658	Empatia é se colocar no lugar do outro.
+659	Vevê Peine
+660	Salte sobre um inimigo e aplique a ele <poison> de Veneno.
+661	O veneno era a cura.
+662	Vevê Poison
+663	Ganhe <block> de Bloqueio, <magic> vezes.
+664	Proteção, a qualquer custo.
+665	Vevê Proteger
+666	Compre <draw>. Se o custo da carta comprada for par, ganhe <ap> PA.
+667	O melhor dos melhores!
+668	Vevê Traiteur
+669	Adicione <strength> de Força e <accuracy> de Precisão a qualquer inimigo.
+670	"Não tenha medo, é só um crocodilo!"\nFamosas últimas palavras.
+671	Vevê Vaillant
+672	Ganhe 1 Armadilha de Urso.\nAdicione 1 cópia de Golpe à sua mão. Ela tem Consumir.
+673	Sempre durma com um olho aberto.
+674	Vevê Veiller
+675	Compre todas as suas cartas Grudentas.
+676	"Já provei coisa pior. Mas também já provei coisa melhor."
+677	Água Benta
+678	Conjure 1 de Veneno, 1 de Queimadura, 1 de Atordoamento e 1 de Gosma quando uma unidade inimiga morrer neste altar.
+679	"Seu sacrifício é bem-vindo."
+680	Altar
+681	Causa 1 de dano e impede o inimigo de se mover. Dura 3 ativações.
+682	É exatamente a mesma coisa, só que maior.
+683	Armadilha de Urso Blindada
+684	Atira 2 quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+685	Se essas panelas aguentaram o gumbo do Billy, o que são umas balas?
+686	Torreta Blindada
+687	Atira 2 quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+688	Por que parar se está funcionando?
+689	Torreta Automática
+690	Causa 1 de dano a qualquer inimigo empurrado contra ele.
+691	Os primeiros lotes foram feitos com dentes de jacaré. Mas simplesmente não compensava.
+692	Arame Farpado
+693	Bloqueia monstros, mas quebra com facilidade.\n\nCompre 1 quando uma Barricada for destruída.
+694	Barris, caixotes, o que tiver!
+695	Barricada
+696	Causa 1 de dano a qualquer inimigo que a tocar. Dura 1 ativação.
+697	Não que haja muitos ursos por aqui.
+698	Armadilha de Urso
+699	Ao ser destruído, causa 1 de dano aos inimigos adjacentes e empurra todos os inimigos para trás.
+700	Dizem que está cheio de molho de jalapeño.
+701	Barril Explosivo
+702	Ao ser destruído, causa 1 de Queimadura a todas as unidades adjacentes.
+703	Barril Vermelho
+704	Atira 2 duas vezes quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+705	Armas maiores são armas melhores!
+706	Mega Torreta Automática
+707	Ao ser destruído, causa 1 de Veneno a todas as unidades adjacentes.
+708	Barril Roxo
+709	Causa 1 de Veneno quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+710	Zarabatanas estão ultrapassadas!
+711	Torreta de Veneno
+712	Causa 1 de dano e 1 de Veneno a qualquer inimigo que a tocar.
+713	Limpar a ferida não vai adiantar nada.
+714	Armadilha de Urso Venenosa
+715	Atrai todos os monstros e causa 1 de Veneno ao ser atingido.
+716	É isso que chamam de "pessoa tóxica"?
+717	Espantalho Venenoso
+718	Conjure 2 de Cura quando uma unidade inimiga morrer neste altar.
+719	Uma vida por uma vida.
+720	Altar de Proteção
+721	Atira 1 e empurra a unidade quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+722	Sai da frente!
+723	Torreta de Empurrão
+724	Causa 1 de dano a qualquer unidade empurrada sobre ela.
+725	Não aceitamos devoluções!
+726	Armadilha de Urso Enferrujada
+727	Conjure 2 de Compra quando uma unidade inimiga morrer neste altar.
+728	Um legado espiritual.
+729	Altar de Sacrifício
+730	Atrai todos os monstros.
+731	Infelizmente, com a chegada de Samedi, os corvos sumiram faz tempo.
+732	Espantalho
+733	Causa 3 de Veneno a qualquer inimigo que os tocar.
+734	Simples, elegante, mortal.
+735	Espinhos
+736	Atrai todos os monstros e causa 1 de dano ao ser atingido.
+737	Este é um assunto espinhoso.
+738	Espantalho Espinhoso
+739	Atira 2 quando uma unidade inimiga entra em sua linha de visão e sofre 1 de dano.
+740	Delegar é sempre bom.
+741	Torreta
+742	Sou um homem ocupado, sapinho.
+743	Mas vou arranjar um tempo para cavar a sua cova depois disso!
+744	Basta!
+745	Vou enterrar você como os outros!
+746	Perdoe-me, Samedi.
+747	Estamos aqui hoje para julgar você.
+748	E eu o sentencio à morte.
+749	Pode recorrer, mas a sentença é definitiva.
+750	Você está livre para ir, sapo.
+751	Então você passou pela cidade...
+752	Entendo...
+753	Você é mais estúpido do que eu pensava.
+754	É hora de recuar.
+755	Esses sapos idiotas acham que já venceram...
+756	Eu voltarei para mostrar a eles o que é desolação.
+757	Hm… Sinto alguma coisa...
+758	Como uma vela, firme diante do vento.
+759	Mas ela não vai resistir à tempestade.
+760	Então você chegou até mim.
+761	Estou impressionado. E você também deveria estar.
+762	Que jeito espetacular de você morrer.
+763	*risadinha*
+764	Olhe só para este insetinho.
+765	Já passou da hora de eu esmagar você.
+766	Samedi me disse que você viria.
+767	Faz tempo que não alimento minhas cobras – você serve!
+768	Seu sapinho insolente, cansei de brincar com você!
+769	Minhas cobras são menos cruéis do que você. Suma da minha frente!
+770	Então <i>você</i> é o tal desafiante de quem todo mundo está falando?
+771	Bom, que situação constrangedora.
+772	Você não vai a lugar nenhum!
+773	Tema Samedi, não a morte.
+774	Samedi me trouxe de volta à vida por um motivo.
+775	Ninguém além dele pode me derrotar!
+776	Não vou ver o outro lado de novo!
+777	Eu falhei... miseravelmente.
+778	Armadilhas... confere!
+779	A verdadeira armadilha são esses preços baixíssimos!
+780	Místico.
+781	Que objeto… intrigante.
+782	A equipe está completa!
+783	Não temos como alimentar mais uma boca.
+784	Não temos como pagar por isso agora.
+785	Vamos precisar de mais recursos.
+786	Conseguimos.
+787	Banimos o Mal deste pântano.
+788	Agora, que comece a reconstrução.
+789	Vamos começar por aqui e juntar o máximo de recursos que pudermos.
+790	Depois, vamos ao que interessa!
+791	Bom trabalho, sapos. Agora, temos que retomar a cidade.
+792	Afinal, esta é a <i>nossa</i> cidade!
+793	A ilha de Samedi… Dá para sentir a corrupção dele daqui.
+794	Esta é a nossa chance de acabar com tudo, sapos.
+795	O bando está cheio!
+796	Receio que estejamos lotados!
+797	Não temos como recrutar mais ninguém.
+798	Pólvora nas ruas, chá Earl Grey nos lençóis!
+799	Levantem-se, sapos!
+800	Matem todos! Sem remorso! (Isso daria um ótimo título de música...)
+801	Uma bela lâmina, para uma bela causa!
+802	Vou abrir caminho a golpes até o Barão Samedi!
+803	Pelo Bayou!
+804	Isso vai dar problema... para eles!
+805	Tomara que funcione!
+806	Adoro uma boa e velha armadilha.
+807	Não dá para carregar mais armadilhas!
+808	Essa já seria uma armadilha a mais.
+809	Este dia marca o fim do seu reinado, demônio!
+810	São muitos! Você precisa de ajuda!
+811	Meu bem, andei ouvindo umas coisas…
+812	Rumores. Sobre o Barão Samedi. Os batedores dizem que ele está saindo do esconderijo.
+813	Tome cuidado na sua jornada.
+814	Eu cuido disso para você, meu bem.
+815	É só deixar aqui que eu faço sumir!
+816	Está ficando cada vez mais difícil encontrar isso, sabia?
+817	O que você vai levar?
+818	Fique à vontade!
+819	Pode perguntar qualquer coisa, meu bem.
+820	Precisa de ajuda?
+821	Você parece estar com cansaço, meu bem.
+822	Sem promoções!
+823	Óleo, ouro… qualquer coisa, na verdade.
+824	Está sentindo esse cheiro? O chef está fazendo sopa de lagostim.
+825	Você é quem sabe, meu bem.
+826	Só do bom e do melhor!
+827	Precisa de alguma coisa, meu bem?
+828	Dê uma olhada!
+829	Então, não deu para salvar aquele alambique, né?
+830	Infelizmente, os lacaios o derrubaram antes que pudéssemos fazer qualquer coisa.
+831	Hm. Que pena.
+832	Bom, entre e tome uma bebida. Na próxima você se sai melhor.
+833	Então, fiquei sabendo daqueles sapos...
+834	Não quero falar sobre isso.
+835	Não se cobre tanto, meu bem. Venha, tome uma bebida.
+836	Não se preocupe tanto com aquele casebre, meu bem, ainda temos armadilhas de sobra aqui!
+837	Tem razão. Mas elas nunca são demais, sabe...
+838	Bom trabalho derrubando aquele caldeirão. Dava para sentir o cheiro lá da cozinha!
+839	Foi um prazer!
+840	Quantas caras novas!
+841	Montando uma equipe, é?
+842	Precisa de reforços, meu bem?
+843	Desculpe, meu bem, mas este salão ainda não está pronto.
+844	Queria poder abrir isto para você, meu bem, mas antes precisamos de mais recursos.
+845	Ah, sim, esse salão é empolgante! Mal posso esperar para abri-lo para você, quando tivermos mais recursos.
+846	Este dia é um divisor de águas para a nossa causa, meu bem.
+847	Neste salão, você vai conhecer os sapos mais corajosos que se possa imaginar.
+848	Mal posso esperar para ver vocês todos juntos! Isso é EMPOLGANTE!
+849	Que empolgante!
+850	Graças à sua ajuda, a Taverna agora vai oferecer ARMADILHAS!
+851	Esperei tanto por isso!
+852	Este é um grande dia para a Taverna, meu bem!
+853	Agora, entre e veja a minha mercadoria.
+854	Estes são itens extremamente raros e poderosos!
+855	Que bom que você voltou, meu bem. Infelizmente, alguns balcões ficaram sem estoque e não posso abri-los agora.
+856	Tive que fechar alguns balcões por enquanto. A Taverna pede desculpas pelo transtorno.
+857	Obrigada, meu bem! A Taverna inteira lhe deve essa.
+858	Isso vai ser de grande ajuda para a Taverna, meu bem!
+859	Ora, vejam só!
+860	Mais estoque significa mais clientes, o que significa mais…! Enfim, obrigada, meu bem!
+861	A próxima rodada é por conta deste sapo valente aqui!
+862	Empolgante!
+863	Ah, sim, ótima escolha! Um dos meus favoritos!
+864	É uma escolha EXCELENTE, meu bem!
+865	Gostou de alguma coisa?
+866	Recém-chegado de sabe-se lá onde!
+867	Dinheiro insuficiente, forasteiro!
+868	Eu sei: está caro. Mas você bem sabe a bagunça que está lá fora!
+869	Aí está você...
+870	Você é o insetinho que minhas raízes sentiram.
+871	Sua agitação inútil chegou ao fim.
+872	Samedi já venceu.
+873	Entendo... você é mais estúpido do que eu pensava!
+874	Agora… paz...
+875	...
+876	... ...
+877	...
+878	...
+879	...
+880	Eu...
+881	Eu… ESMAGA!
+882	Descanse.
+883	Sem...
+884	Sem… PIEDADE!
+885	Me...
+886	Me perdoe.
+887	Seu espírito assombrou estes pântanos por tempo demais.
+888	Chega de figuras sem alma vagando por nossos pensamentos.
+889	Este é um novo dia para o Bayou.
+890	Samedi… Estou indo atrás de você.
+891	Sinto o mal aqui. Nada com que eu não possa lidar.
+892	Agora, rumo à cidade…
+893	Ou ao que restou dela.
+894	Aqui estamos, sapos. O covil de Samedi.
+895	Você… de novo?
+896	Saia da minha cabeça! Pode apostar que eu voltaria atrás de você!
+897	Eu sinto... o Mal. E o Mal eu hei de expurgar.
+898	Eles se foram, mas a causa nunca morrerá!
+899	Volte para o lugar de onde veio, demônio.
+900	Nasce uma aurora de esperança e prosperidade.
+901	Foi aqui que eu desembarquei.
+902	Em meio à desolação, vi alguns recursos estratégicos que podem nos ajudar.
+903	A cidade… Um lugar temido.
+904	Mas este é o nosso caminho até Samedi, e não vamos parar agora!
+905	É agora, sapos.
+906	Este é o último passo para banir o Mal desta terra… pântano… lugar.
+907	Nunca é tarde para se juntar a nós!
+908	Agradeço a ajuda!
+909	Fora, demônios!
+910	Tantas maneiras de usar um rifle!
+911	Adoro o cheiro de Água Benta pela manhã.
+912	Isso é óleo para um mês inteiro no esconderijo!
+913	Esse óleo era a nossa salvação!
+914	Fique com suas raízes malignas para você, Samedi!
+915	Nossos postos avançados estão caindo um após o outro. Isso precisa PARAR!
+916	E aí, como foi lá fora?
+917	Ah, você sabe...
+918	Não dá para ganhar todas!

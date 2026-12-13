@@ -1,0 +1,8 @@
+# Arquivos originais do jogo (protegidos por direitos autorais) — nunca versionar
+backup/
+source.json
+en.tsv
+
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,300 @@
+0	<countdown> <b>Abate(s)</b> até <b>+<ap> de Barricada</b>
+1	Batedor
+2	Compre <draw> carta adicional por turno.\n\nGanhe <strength> de Força sempre que sofrer dano de uma carta ou de um Vevê.\n\nSofra <magic> a menos de dano de Veneno e 1 a mais de dano de Queimadura.
+3	Inativo, mas conta como unidade em qualquer ação.\nFetiches são destruídos no fim do seu turno.\nAo serem destruídos, os Fetiches espalham seus status negativos para os inimigos próximos e seus status positivos para o jogador.
+4	Fetiche
+5	A Vidente é uma Rainha Vodu vinda do além, dona de poderes místicos incalculáveis. Por que ela veio para cá? Seus olhos costurados não revelam nada, mas talvez seja melhor deixar certas perguntas sem resposta…
+6	A Vidente
+7	<countdown> <b>Tiro(s)</b> até <b>Precisão</b>
+8	<countdown> <b>cartas jogadas</b> até <b>+<stun> de Atordoamento</b>.
+9	A próxima bebida é por conta da casa!
+10	Mais divertido que briga de bêbado.
+11	O Barão Samedi entra num bar e, de repente...
+12	Aplique <stun> de Atordoamento a todos os inimigos sempre que jogar <magic> cartas em um único turno.
+13	O Bartender
+14	<countdown> <b>Estocada(s)</b> até <b>+<block> de Bloqueio</b>.
+15	Em brasa!
+16	Nota mental: fazer essas coisas mais pontudas.
+17	Todas essas armas, usadas com tanta maestria – dá até vontade de chorar.
+18	Ganhe <block> de Bloqueio a cada <magic> Estocadas.
+19	O Ferreiro
+20	Brutal.
+21	Incrível.
+22	Excelente.
+23	Ganhe <ap> PA ao colocar uma armadilha.
+24	O Construtor
+25	<countdown> Abate(s) até <b>+<ap> PA</b>.
+26	Você está estragando a carne!
+27	Hoje o prato do dia é você!
+28	Vai um bife aí?
+29	Ganhe <ap> PA a cada <magic> inimigos que você matar.
+30	O Açougueiro
+31	<countdown> <b>Tiro(s)</b> até <b>+<ap> PA</b>.
+32	Hoje ninguém aqui vai morder a bala!
+33	Gerônimo!
+34	Avante, para a batalha!
+35	Ganhe <ap> PA a cada <magic> Tiros.
+36	O Capitão
+37	Compre <draw> ao ganhar Bloqueio.\nGanhe <block> de Bloqueio na primeira vez que usar um Vevê a cada turno.
+38	O Pregador
+39	Cure <heal> a cada <magic> vezes que você for empurrado contra um obstáculo ou uma unidade. O Doutor não impede a morte.
+40	O Doutor
+41	Ganhe uma Armadilha de Urso a cada <magic> inimigos que você Empurrar.
+42	O Jardineiro
+43	Cure <heal> ao usar um Vevê.
+44	O Curandeiro
+45	Sempre que sofrer dano de uma carta ou de um Vevê, ganhe <strength> de Força.
+46	O Houngan
+47	Ganhe <ap> PA quando uma Armadilha de Urso for ativada.
+48	O Caçador
+49	Compre <draw> quando uma armadilha for ativada.
+50	O Inventor
+51	Sempre que um inimigo atacar outro inimigo, ele sofre <magic> a mais de dano e você compra <draw>.
+52	O Mercenário
+53	Compre <draw> ao Atirar de pelo menos <magic> casas de distância.
+54	O Oculista
+55	<countdown> Abate(s) até <b>Comprar <draw> e Descartar <discard></b>.
+56	Compre <draw> e descarte <discard> a cada <magic> inimigos que você matar.
+57	O Garimpeiro
+58	Ganhe <strength> de Força ao ganhar Queimadura, Veneno ou Gosma.
+59	O Destilador Bruto
+60	<countdown> carta(s) de movimento jogada(s) até <b>Comprar <draw></b>.
+61	Compre <draw> a cada <magic> carta(s) de movimento que você jogar.
+62	O Sapateiro
+63	Ganhe <accuracy> de Precisão ao jogar uma carta de movimento.
+64	O Alfaiate
+65	Compre <draw> e descarte <discard> na primeira vez que sofrer dano durante o seu turno.
+66	O Comediante
+67	<countdown> cartas de movimento jogadas até <b>+<magic> Vevê(s)</b>.
+68	Ganhe <magic> Vevê(s) aleatório(s) ao jogar <move> cartas de movimento neste turno.
+69	O Entalhador de Vevês
+70	Ganhe <ap> de Barricada a cada <magic> inimigos que você matar neste turno.\n\nCompre <draw> quando uma Barricada for destruída.\n\nAtirar em inimigos adjacentes aplica <stun> de Atordoamento.
+71	Último herdeiro de uma família aristocrática, o Líder abriu mão de sua vida confortável para liderar a revolta contra o Barão Samedi.
+72	O Líder
+73	Ganhe 1 de Precisão no início do seu turno.\nPerca 1 de Precisão na segunda vez que Atirar a cada turno.\n\nAtirar em inimigos adjacentes empurra você para trás.
+74	A Irmã, muito respeitada na Ordem Sagrada, foi enviada para purificar o Bayou de suas forças ocultas e pôr fim ao reinado do Barão Samedi.
+75	A Irmã
+76	Ganhe <strength> de Força.\nSe você tiver mais de <magic> sapos no seu bando, ganhe <stab> de Força em vez disso.
+77	Pergunte a qualquer um, todos dirão a mesma coisa: não há nada melhor do que uma boa e velha briga de socos de vez em quando.
+78	Briga de Bar
+79	Ganhe <strength> de Força.\nEstoque <stab>.
+80	É sempre importante motivar as tropas. E assustar o inimigo. E desabafar um pouco.
+81	Grito de Guerra
+82	Escolha <magic> casas ao seu redor e solte minas. Os inimigos recebem <shoot> de dano ao contato.
+83	A artilharia é recuperada a um alto custo de vidas, mas cada peça é uma vantagem decisiva no campo de batalha.
+84	Canhonada
+85	Ganhe <counter> de Queimadura.\nJogar esta carta aumenta esse número em <magic>.
+86	O Bayou foi construído sobre planos ordenados e boas maneiras. Samedi tinha outras ideias.
+87	Caos
+89	Mova-se até o inimigo e Estoque <stab>. Se o seu bando tiver pelo menos <magic> sapos, ganhe <strength> de Força antes.
+90	Nada aperta mais o peito do que o som estrondoso de botas pesadas.
+91	Investida
+92	Avance até um inimigo, ganhe 1 de Força e Estoque-o.
+93	Compre <draw>.
+94	Ninguém ousa perguntar para que servem esses rituais. Ninguém ousa pedir que parem.
+95	Prece Confusa
+96	Espalhe <poison> de Veneno. Aumente isso em <ap> para cada unidade na corrente. Se o efeito se Espalhar para pelo menos <magic> unidades, Compre <draw>.
+97	Não há veneno pior do que o desespero. E esse nunca vai se espalhar pelo Bayou!
+98	Contaminar
+99	Estoque <stab>. Aplique <poison> de Veneno e <burn> de Queimadura.
+100	Há muitas maneiras de envenenar alguém, mas o óleo de crocodilo é a que morde mais rápido.
+101	Óleo de Crocodilo
+102	Puxe um inimigo até você e Estoque <stab>.
+103	"A rebelião é feita de acordos suspeitos fechados por sapos suspeitos. Mas você não ouviu isso de mim."
+104	Pacto Perigoso
+105	Puxe um inimigo até você e Estoque <stab>.
+106	Troque a posição de uma unidade com a de um Fetiche.
+107	O velho casebre no topo da Colina dos Lwas estava abandonado desde que qualquer um conseguia se lembrar. Isso foi antes de Samedi se instalar, é claro.
+108	Magia Sombria
+109	Perca <magic> PA ao comprar esta carta.
+110	Para um Barão, a Morte não tem consequências. Eles prosperam com ela.
+111	Morte
+113	Estoque <stab>. Troque de posição. Se este ataque foi letal, Conjure <strength> de Força antes de se mover.
+114	Em situações realmente desesperadoras, só dá para contar com duas coisas: a sua esperteza e um bendito milagre.
+115	Deus Ex Machina
+117	Compre <draw> e descarte <discard>. Conjure tanta Compra, Cura e Força quanto o custo da carta descartada.
+118	Serenidade agora.
+119	Libertação Fúngica
+120	Perca toda a sua Queimadura e ganhe a mesma quantidade de Força.\n Estoque <stab>.
+121	"O que você está fazendo no meu pântano?!"
+122	Fúria
+123	Cure <heal>.
+124	Tempo de preparo: 1 hora.\nTempo de cozimento: 2 horas e meia.\nTempo para comer: 5 minutos.
+125	Gumbo
+126	Estoque <stab>.\nSe você tiver pelo menos <strength> de Força, ganhe <ap> PA e compre <draw>.
+127	"Você vai ter que terminar sua sopa de lagostim se quiser ficar forte!"
+128	Hercúleo
+129	Estoque <stab>.
+130	Estoque <stab>. Se for letal, Conjure <draw> de Compra.
+131	A desgraça de um sapo é o ganho de outro.
+132	Nada se Perde
+134	Coloque um Fetiche no mapa e troque de posição com ele.
+135	O Vodu é onipresente no Bayou. Alguns o praticam, enquanto outros... são submetidos a ele.
+136	Puxando as Cordas
+137	Coloque uma Barricada atrás de um inimigo.\nEstoque <stab> e Empurre.
+138	"E, de repente, a fumaça e as faíscas pareciam ar fresco na minha pele. Todos ficaram em silêncio por um momento, e eu percebi que tínhamos conseguido: tínhamos retomado a cidade."\n Trecho de uma carta anônima, encontrada na Colina dos Lwas.
+139	Levante-se
+140	Conjure <heal> de Cura. Troque de posição com o Fetiche e destrua-o.
+141	Tempo de preparo: uma hora.\nTempo de cozimento: duas horas e meia.\nTempo para comer: 5 minutos.
+142	Sacrifício
+143	Troque de posição com qualquer Fetiche no mapa.
+144	Nunca questione o preço, nunca questione a qualidade, mas, acima de tudo: nunca questione a origem.
+145	Mercador de Gris-gris
+146	Descarte sua mão e depois Atire. O dano causado é igual ao número de cartas descartadas.
+147	Sabíamos que nem todos nós sairíamos dessa. "Vejo você do outro lado", eu disse. "Onde quer que seja."
+148	Assalto
+149	Descarte sua mão e depois Atire. O dano causado é igual ao número de cartas descartadas. Compre 1.
+150	Empurre uma unidade e depois Atire <shoot> na direção dela.
+151	Às vezes, o Xerife se sentava nos degraus de seu escritório e acendia um charuto enquanto olhava as estrelas.
+152	Autoridade
+153	Empurre uma unidade e depois Atire <shoot> na direção dela.
+154	Puxe uma unidade. Se ela ficar adjacente, Estoque <stab>.
+155	Às vezes, as ideias mais idiotas simplesmente… funcionam?
+156	Isca
+159	Quando esta carta for descartada, Cure <heal> e ganhe <ap> PA.
+160	O poder não vem de graça. No Bayou, ele vem da traseira de uma carroça no meio da noite.
+161	Ídolo Poderoso
+162	Empurre todas as casas ao redor e ganhe 2 de Força. Compre 1 carta de Movimento.
+163	Mova <move>. Ganhe 1 PA por casa percorrida.
+164	A velha linha de trem ficou aberta por apenas algumas semanas antes de Samedi tomar o poder. Dizem que alguns sapos rebeldes ainda a operam em segredo…
+165	Expresso do Bayou
+166	Mova <move>. Ganhe 1 de Precisão por inimigo na sua linha de visão final.
+167	No meio da noite, ninguém ouve você coaxar.
+168	Tornar-se Sombra
+169	Mova <move>. Ganhe 1 de Precisão por inimigo na sua linha de visão final.
+170	Atire <shoot> e Empurre seu alvo.
+171	"Isso se chama matar dois pássaros com uma bala só."
+172	Chumbo Grosso
+173	Atire <shoot> e Empurre seu alvo.
+174	Atire <shoot>. Se o seu alvo estiver a pelo menos <magic> casas de distância, ganhe <ap> PA.
+175	Desafiar o Mal
+176	Mova <move>.\nCompre <draw>.
+177	Marchar, lutar, reagrupar, marchar de novo. A revolução nunca termina.
+178	Retorno
+179	Mova <move>.\n Compre <draw>.
+180	Atire <shoot> no alvo. O ataque atravessa 2 casas atrás do alvo.
+181	O coração da guerrilha é acabar com o inimigo em um único golpe. Entrar, bater forte, sair.
+182	Coup de Main
+183	Atire <shoot> no alvo. O ataque atravessa 2 casas atrás do alvo.
+184	Aplique <burn> de Queimadura e <poison> de Veneno ao alvo e a todas as unidades adjacentes.
+185	Há alguns lugares aonde nem a Patrulha Noturna vai... e não é por causa dos monstros.
+186	Pacto Perigoso
+187	Estoque <stab>. Ganhe <block> para cada vez que você sofreu dano de uma carta neste combate.
+188	Atravesse qualquer número de unidades (ou armadilhas) em linha. Cause <magic> de dano a cada unidade (ou armadilha) que você atravessar.
+189	Às vezes, você planeja com cuidado e executa com elegância. Às vezes, você só corre para cima deles e torce pelo melhor.
+190	Disparada
+191	Atire <shoot>. Esta carta causa <magic> a mais de dano por casa entre você e seu alvo.
+192	Proteger-se é uma necessidade para qualquer atirador de elite. É igualmente importante para um sapo com um bacamarte.
+193	Recuo Defensivo
+194	Atire <shoot>. Você pode Atirar através de obstáculos.
+195	Troque de posição com um inimigo. Ambos ganham <poison> de Veneno.
+196	A morte vem de cima. E de trás. De todo lugar, na verdade.
+197	Envenenamento à Distância
+198	Troque de posição com um inimigo e aplique a ele <poison> de Veneno.
+199	Compre <draw>. Compre <magic> a menos para cada inimigo adjacente a você.
+200	Se você não respeitar as regras, vai parar numa cela. Mas, para os sapos mais esquentados, isso mal basta para segurá-los.
+201	Enfim Livre
+203	Mova <move>.
+204	A aguardente pode ter certos… efeitos colaterais.
+205	Corrida Frenética
+206	Mova <move>.
+207	Perca toda a sua Queimadura e ganhe a mesma quantidade de Força.\nEstoque <stab>.
+208	Cure <heal>.
+210	Gumbo
+211	Cure <heal> e ganhe <block> de Bloqueio.
+213	Adicione <magic> cópias de Tiro à Distância à sua mão. Ambas têm Consumir.
+214	Caçadores desejam uma única coisa: não serem eles os caçados.
+215	Caçada
+216	Adicione <magic> cópias de Tiro à Distância à sua mão. Elas têm Consumir.
+217	Salte <move>. Se um inimigo com <magic> PV estiver na casa-alvo, você pode aterrissar sobre ele e matá-lo.
+218	Parece… natural.
+219	Salto
+220	Mova-se para qualquer casa em um raio de <move> casas. Se houver na casa-alvo um inimigo com 1 PV restante, você pode aterrissar sobre ele e matá-lo.
+221	"Só… só existe… Samedi. Nada… além de… Samedi."
+222	Sofra <magic> de dano.
+223	Infecção Mental
+224	Ganhe <burn> de Queimadura. Para cada Queimadura que você tiver, adicione 1 Golpe à sua mão. Eles têm À Prova de Queimadura e Consumir.
+225	Mesmo sendo ilegal, a bebida clandestina é tão fácil de achar que tem gente que chama a avenida principal de "Rua da Aguardente".
+226	Aguardente
+228	Compre <draw> e ganhe <accuracy> de Precisão.
+229	No Bayou, movimento significa sobrevivência.
+230	Uivo
+231	Conjure <stun> de Atordoamento e troque de posição com este Fetiche.
+232	Que instrumento estranho. E que som delicado!
+233	Serrote Musical
+234	Não é afetado por Atordoamento.\n Perca todo o seu Atordoamento e aplique <magic> de Atordoamento a qualquer unidade adjacente.
+235	Atire <shoot>. Se o alvo estiver a pelo menos <magic> casas de distância, ganhe <ap> PA e compre <draw>.
+236	Destemido? Valente? Não se importa em sumir na noite e nunca mais ser visto? Precisamos de VOCÊ na Patrulha Noturna!
+237	Patrulha
+238	Atire <shoot>. Se o alvo estiver a pelo menos <magic> casas de distância, ganhe <draw> PA e compre <draw>.
+239	Atire <shoot>. Se o seu alvo estava a pelo menos <magic> casas de distância, aumente o poder desta carta em <accuracy> neste combate.
+240	"Arrependa-se antes de ser devolvido ao seu criador! Arrependa-se!"
+241	Penitência
+242	Atire <shoot>. Se o seu alvo estava a pelo menos <magic> casas de distância, aumente o poder desta carta em <accuracy> neste combate.
+243	Estoque <stab> o alvo. O ataque atravessa 1 casa atrás do alvo. Empurre a unidade na segunda casa.
+244	"Não tenho nada contra uma ajudinha. Venha de que lado vier."
+245	Transpassar
+246	Estoque <stab> o alvo. O ataque atravessa 1 casa atrás do alvo.
+247	Empurre todos os inimigos adjacentes ao seu sapo.\n Descarte 1.
+248	O combate corpo a corpo tem suas vantagens, com certeza. Mas esse cheiro...
+249	Repelir
+250	Atire <shoot>.
+251	Nem todo sapo é experiente com um rifle... mas cuidado com os que são.
+252	Tiro à Distância
+253	Atire <shoot>.
+254	Conjure todos os seus status.
+255	A morte não é o fim.
+256	Renascimento
+257	Compre <draw> e descarte <discard>.
+258	"O silêncio vale ouro."
+259	Silêncio
+260	Mova <move> na diagonal.
+261	O sono é sagrado no Bayou, então quem vaga à noite geralmente não está tramando boa coisa… ou está atendendo ao chamado da aguardente.
+262	Escapulida
+263	Estoque <stab> e Empurre tanto à sua frente quanto atrás de você.
+264	"A próxima rodada é por minha conta!"
+265	Giro
+266	Mova <move>.
+267	Cada passo em direção a Samedi é um passo em direção à liberdade.
+268	Passo
+269	Estoque <stab> um inimigo e Empurre-o.
+270	Primeira lição: enfie neles a ponta afiada.
+271	Golpe
+272	Compre <draw> por inimigo na sua linha de visão.
+273	Estar alerta e vigilante é um hábito difícil de largar. Como um sapo pode dormir tranquilo sabendo o que há lá fora?
+274	Vigiar
+275	Compre <draw> por inimigo na sua linha de visão. Ganhe <magic> PA.
+276	Troque de lugar com um inimigo e depois empurre-o 1 casa para trás.
+277	Um passo para a frente, dois para trás: esse tipo de dança nunca dura!
+278	Troca-Troca
+279	Estoque <stab> e Empurre.\n Se o alvo atingir um obstáculo, compre <draw>.
+280	Uma farpa grossa dói, mas é fácil de tirar. Melhor passar despercebido e esperar a hora certa.
+281	Espinho
+282	Escolha <discard> cartas para descartar.
+283	Descartar
+284	<countdown> <b>golpes</b> até ativar.
+285	Ataca grandes áreas do mapa, causando dano e infligindo aleatoriamente Veneno, Queimadura, Atordoamento ou Gosma.
+286	Outrora um estranho no Bayou, Samedi marcou com sua chegada o fim da tranquilidade na Colina dos Lwas. Agora, embriagado pelo próprio poder, ele vive para espalhar sua monstruosidade por esta terra antes pacífica.
+287	Barão Samedi
+288	A cada <magic> de dano sofrido, o Barão Samedi remove todo o Bloqueio do seu Sapo. Em seguida, ele inflige <stun> de Atordoamento, <burn> de Queimadura, <poison> de Veneno e <slime> de Gosma.
+289	Atira, inflige Veneno e bloqueia casas.
+290	Um assassino infame que foi condenado, executado e ressuscitado pelo Barão Kriminel. Mesmo como cadáver reanimado, Billy the Kill é movido pela sede de sangue. Sua grande capa esconde pesadas algemas presas aos pulsos, provavelmente para impedi-lo de ficar… empolgado demais.
+291	Billy the Kill
+292	Ganha <accuracy> de Precisão toda vez que o jogador Atira.
+293	Move-se pelo mapa em uma direção aleatória. Estoca causando <stab> e solta minas que infligem <burn> de Queimadura.
+294	O General Smith foi o primeiro a sucumbir ao Barão. Ele se entregou em troca da vida de seus soldados, implorando clemência ao Barão. Em troca, Samedi lhes concedeu "vidas" de outro tipo. Mesmo na não-morte, os soldados de Smith seguem cada uma de suas ordens.
+295	General Smith
+296	Ganha <strength> de Força toda vez que um lacaio é morto.
+297	Estoca <stab> e se cura em <heal>.
+298	Cuidado com os lugares vazios da terra. O Mestre Vodu é uma casca, animada por uma energia malévola inesgotável. Sua magia drena a energia vital de outras criaturas, deixando-as pouco mais do que cascas também.
+299	Mestre Vodu
+300	Cura <heal> a cada <magic> cartas jogadas.
+301	Dispara 2 projéteis que infligem <shoot> de dano e <burn> de Queimadura.
+302	O 8º Regimento era famoso por seus soldados de elite, e é por isso também que sua demanda excessiva por suprimentos de guerra era tolerada.
+303	Juggernaut
+304	Solta 2 projéteis que infligem <shoot> de dano e <burn> de Queimadura.
+305	O mesmo fogo que reduziu nossa cidade a cinzas.
+306	Portador da Lanterna
+307	Solta Veneno à frente e atrás de si.
+308	Ninguém nunca soube o que havia naqueles frascos. Mas agora dá para supor que não era coisa boa.
+309	Médico do Regimento

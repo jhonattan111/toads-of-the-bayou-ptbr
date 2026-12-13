@@ -1,0 +1,290 @@
+310	Atira <shoot> e é empurrado para trás pelo recuo.
+311	Uma pobre alma que pereceu lutando contra as forças de Samedi… antes de ser cruelmente trazida de volta para lutar ao lado delas.
+312	Soldado
+313	Estoca <stab> e se cura em <heal>.
+314	Um lacaio criado a partir de uma corda e uma agulha. Sua ponta afiada drena a vitalidade dos inimigos.
+315	Agulha Vodu
+316	Invoca lápides do chão, ataca com seus corvos e cria redemoinhos de fogo.
+317	O guardião dos cemitérios, que decide quem entra… e quem sai. Sua capa de penas de corvo e sua pá gigante formam uma silhueta aterrorizante, que faz os sapos fugirem de longe.
+318	Barão Cimetière
+319	Perde <ap> PA toda vez que um túmulo é destruído.
+320	Sela casas para manter os inimigos à sua mercê.
+321	Servo leal de Samedi, Kriminel é o juiz, júri e carrasco oficial do Bayou, embora seja óbvio qual é o seu papel favorito. Ele é especialmente fã de Billy the Kill, a quem já abateu e trouxe de volta 137 vezes... até agora.
+322	Barão Kriminel
+323	Descarte <discard> carta no início de cada turno.
+324	Lança raios e cobras em seus alvos.
+325	Divindade da vida e do prazer, a Baronesa La Croix dá um fim rápido a ambos para quem a desafia. A píton gigante enrolada em seu pescoço costuma cuidar do trabalho sujo.
+326	Baronesa La Croix
+327	Ganha <strength> de Força toda vez que ganha Queimadura, Veneno, Atordoamento ou Gosma.
+328	Batedor de Samedi
+329	Estoca <stab> à frente e atrás de si e ganha <block> de Bloqueio.
+330	Os guerreiros mais dedicados e orgulhosos de Samedi. Eles vivem para servi-lo – mas será que essa vida vale a pena?
+331	Estoca <stab> e aplica <slime> de Gosma à frente e atrás de si.
+332	Aqueles que caem hão de se levantar. Nem na morte os Barões dão descanso.
+333	Cura <heal> e adiciona <block> de Bloqueio a outro inimigo.
+334	Até os poderes mais sagrados podem servir às causas mais malditas.
+335	Cospe <magic> projéteis que causam <stab> de dano e infligem <poison> de Veneno e <slime> de Gosma.
+336	Alguns lacaios recebem pequenas doses do Veneno de Samedi para desenvolver imunidade a ele. Infelizmente, seus alvos não.
+337	Atira <shoot>, aplica <stun> de Atordoamento e ganha <block> de Bloqueio.
+338	O povo da Colina dos Lwas falava muito do "Ti Bon Ange", um espírito angelical que representava as almas boas. Será que eles também foram corrompidos por Samedi?
+339	Perca 1 PA ao ser empurrado.
+340	Perca 1 PA ao ganhar Veneno.
+341	Perca 1 PA ao sofrer dano de Queimadura.
+342	Barão Cimetière
+343	Barão Kriminel
+344	Baronesa La Croix
+345	Causa <shoot> de dano. O ataque atravessa 1 casa adicional atrás do alvo.
+346	Outrora o orgulho e a alegria do Regimento, os juggernauts agora são o pesadelo da rebelião.
+347	Juggernaut
+348	Aplica <kw=burn> a um sapo adjacente.
+349	Dizem que essas lanternas pertenciam a soldados que se perderam no Bayou.
+350	Aranha-Lampião
+351	Causa dano a um sapo distante.
+352	"Sou só uma árvore, não tem nada para ver aqui!"
+353	Arvorezinha
+354	Causa dano a uma área ao seu redor.
+355	Antes apenas uma árvore do Bayou, este tronco agora abriga milhares de espíritos fracos controlados por Samedi.
+356	A Árvore Poderosa
+357	Causa Veneno e Empurra seu alvo.
+358	Você pode correr… mas não pode fugir da coceira.
+359	Mosquito Musgoso
+360	Move-se pelo mapa em uma direção aleatória. Espalha Veneno.
+361	Os tentáculos do mal de Samedi se espalharam pela água do pântano e corrompem tudo o que tocam. Onde antes havia alegria e vida, agora só há morte e podridão. Agora só há... a Mãe Musgo.
+362	Mãe Musgo
+363	Causa <stab> de dano e aplica <kw=stun> a uma casa adjacente.
+364	Dizem que essas criaturas também respiram pelas trombetas...
+365	Monstro do Barulho
+366	Lança projéteis flamejantes nos sapos.
+367	Quando o Velho Joe topou com a velha lanterna do Barão, os outros disseram que é melhor deixar em paz os objetos estranhos achados no pântano. O Velho Joe não deu ouvidos. Agora, o Velho Joe encara a pequena chama, noite e dia. O Velho Joe sussurra para sua lanterna, e sua lanterna sussurra de volta.
+368	Velho Joe
+369	Causa dano a um sapo adjacente.
+370	Essas criaturas musgosas são mais burras do que perigosas.
+371	Coisa do Pântano
+372	Colosso Vodu
+373	Embalsamador Vodu
+374	Curandeiro Vodu
+375	Infectado Vodu
+376	Causa 2 de dano e cura 1 PV.
+377	Agulhas… cordas… e um olhar vazio.
+378	Agulha
+379	Querubim Vodu
+380	Esta carta não ativa nenhum acúmulo de Queimadura.
+381	À Prova de Queimadura
+382	Compre esta carta no início de cada turno ou ao matar um inimigo.
+383	Grudenta
+384	Esta carta inflige um efeito negativo quando ativada.
+385	Maldição
+386	Aproxime de você em uma casa um inimigo na sua linha de visão. (Inimigos adjacentes vão colidir com o jogador!)
+387	Puxar
+388	Cartas de Ritual dão 1 de Bloqueio se estiverem na mão no fim do turno.
+389	Carta de Ritual
+390	Cartas Sacrificadas fazem você comprar 1 carta extra no próximo turno se estiverem na mão no fim do turno.
+391	Carta Sacrificada
+392	Quando um efeito de status é Espalhado, cada unidade recebe o efeito e o aplica a todas as unidades adjacentes a ela.
+393	Espalhar
+394	Esta carta não é afetada por Atordoamento.
+395	À Prova de Atordoamento
+396	Aumenta o dano de <kw=shoot>.
+397	Precisão
+398	Aplique um determinado status a um Fetiche. Se não houver Fetiche, crie um antes. É possível Conjurar nas diagonais.
+399	Conjurar
+400	Esta carta só pode ser jogada uma vez por combate.
+401	Consumir
+402	Remova <kw=poison>.
+403	Purificar
+404	Descartar esta carta ativa um efeito.
+405	Descartada
+406	Compre uma carta do seu baralho.
+407	Comprar
+408	Reduz <kw=burn>.
+409	Extinguir
+410	Restaura PV.
+411	Curar
+412	Mova um sapo pelo mapa.
+413	Mover
+414	Empurre uma unidade para trás.
+415	Empurrar
+416	Cause dano a unidades adjacentes ou não adjacentes.
+417	Atirar
+418	Cause dano a uma unidade adjacente.
+419	Estocar
+420	Causa 1 de dano ao ser jogada.
+421	Sofra 1 de dano.
+422	Aumenta o dano de <kw=stab>.
+423	Força
+424	Cada carta jogada antes desta neste turno reduz o poder dela em 1.
+425	Cronometrada
+426	Esta carta não pode ser jogada da sua mão.
+427	Injogável
+431	Igreja
+433	Prefeitura
+436	Forja
+438	Guarnição
+441	Cabana do Caçador
+444	Cabana do Lenhador
+447	Mercado
+450	Delegacia do Xerife
+453	Caldeirão de Poções
+456	Posto de Apoio
+459	Taverna
+462	Cabana da Bruxa
+465	Esta unidade pode se mover e atacar no turno em que entra no campo de batalha.
+466	Veloz
+467	Reduz o dano recebido em 1. \nRemova 1 de Bloqueio para cada golpe recebido.\nRemova todo o seu Bloqueio no início do turno desta unidade.
+468	Bloqueio
+469	Quando você tem Queimadura, sofre 1 de dano ao jogar uma carta.\nInimigos com Queimadura sofrem 1 de dano ao atacar.\nRemova 1 de Queimadura no início do turno desta unidade.
+470	Queimadura
+471	No início do turno desta unidade, receba 1 de dano por Veneno.\nDepois, remova 1 de Veneno.
+472	Veneno
+473	Receba 1 de dano quando esta unidade se mover.\nRemova 1 de Gosma quando esta unidade se mover.\nRemova 1 de Gosma no início do turno desta unidade.
+474	Gosma
+475	As cartas custam +1 PA por Atordoamento.\nInimigos atordoados não podem se mover nem atacar.\nRemova 1 de Atordoamento no início do turno desta unidade.
+476	Atordoamento
+477	Esta unidade não pode ser Empurrada.
+478	Pesado
+479	Imune
+480	Bem-vindo à Taverna, meu bem! Este é o quartel-general da rebelião.
+481	É aqui que os sapos mais corajosos do Bayou se reúnem para repelir a corrupção do Barão Samedi.
+482	Vou deixar você fazer suas compras agora, meu bem. Se precisar de qualquer coisa, estou logo aqui, ao lado do caixa.
+483	Precisamos das suas habilidades – ouvimos falar das suas proezas no campo de batalha. Que tal se juntar a nós?
+484	O Mapa do Bayou é o nosso ponto de partida para cada missão. Dê uma olhada!
+485	Antes de sequer pensar em enfrentar Samedi, precisamos retomar estas três ilhas estratégicas. Cada missão bem-sucedida nos deixa um passo mais perto de derrotá-lo.
+486	A última é onde Samedi está escondido. Antes de chegar lá, vamos ter que abrir caminho pelas 2 primeiras.
+487	Daqui, você pode partir direto para a ação. Parece que já estão precisando de você, meu bem!
+488	Conforme você avança pelo território do Barão, os lacaios dele vão ficando mais perigosos. Por isso, tenho a coisa certa para você, meu bem…
+489	Bem-vindo de volta, meu bem!
+490	O Bayou não tem piedade, então fico feliz que você tenha voltado inteiro... mas, pelo que ouvi a seu respeito, não me surpreende!
+491	Ah, você conseguiu encontrar Óleo! Que tal uma troca?
+492	Venha aqui para trás do balcão comigo. Tenho uma coisa que pode interessar...
+493	É raro por estas bandas, mas, se você encontrar Ouro por aí, posso usá-lo para ampliar a Taverna!
+494	No início de cada missão, você precisa escolher uma posição inicial. Dê uma olhada nos objetivos para encontrar a melhor abordagem!
+495	No Bayou, como somos gente civilizada, o combate é por turnos. No início do seu turno, você recebe 3 Pontos de Ação (PA) e compra uma mão cheia de cartas!\n  \nJogar cartas custa PA, então planeje suas ações com sabedoria.
+496	Passe o cursor sobre cada carta para saber mais sobre como ela funciona.\n\nLeia com atenção! Até as cartas básicas podem ter modificadores. Por exemplo, <b><i>Passo</i></b> tem o efeito <b>Cronometrada</b> (para cada carta que você jogar antes de <b><i>Passo</i></b>, você se move 1 casa a menos) e o efeito <b>Grudenta</b> (ou seja, você compra <b><i>Passo</i></b> todo turno ou sempre que matar um inimigo)
+497	Quando terminar o seu turno, você pode encerrá-lo pressionando este botão.\n \nOs inimigos então jogam o turno deles, então cuide para não esquecer nada!
+498	Os inimigos sempre anunciam o próximo ataque, o que significa que você sempre terá um turno para reagir ao plano deles.
+499	Os inimigos executam o ataque anunciado aconteça o que acontecer. Isso significa que você pode fazê-los atacar uns aos outros, empurrando-os, por exemplo!
+500	A maioria dos inimigos não pode se mover nem atacar no primeiro turno. Isso lhe dá a chance de eliminá-los antes que virem uma ameaça.\n  \nOs indicadores vermelhos mostram onde cada inimigo pretende atacar no próximo turno. A maioria dos inimigos realiza o ataque planejado mesmo que seja movida – então use isso a seu favor!
+501	Agora, cuidado! Esta é a sua barra de vida. Se os seus Pontos de Vida (PV) chegarem a 0, você morre e perde a partida.\n \n Passe o cursor sobre si mesmo para ver sua barra de vida.
+502	Para concluir uma missão e ganhar recompensas, você precisa completar objetivos. Eles aparecem no canto superior direito da tela. Passe o cursor sobre eles para destacar os itens correspondentes no mapa. \n \nFalhar em proteger objetivos adiciona cartas de Maldição ao seu baralho.
+503	Tudo pronto.\n  \nAbra caminho pelas forças de Samedi e retome nossas ilhas. Fique de olho nos temíveis generais dele: o Barão Cimetière, a Baronesa La Croix e o Barão Kriminel.\n  \nSamedi está à espreita. Quando perceber que a nossa rebelião ameaça seu domínio, ele sairá do esconderijo.\n  \nAprenda com seus erros – você pode falhar, mas nunca vai se render. \n  \nÉ hora de libertar o Bayou!
+504	Cada Sapo tem efeitos passivos diferentes.\n \nPasse o cursor sobre o seu retrato para saber mais.
+505	Você pode mover a câmera com as teclas WASD, as setas ou o analógico direito. Também pode clicar e arrastar com o botão do meio do mouse.\n\nVocê pode aproximar e afastar com a roda do mouse ou com os gatilhos do controle.
+506	Em Toads of the Bayou, você precisará travar combates táticos para retomar o seu amado pântano.
+507	Este é o seu inventário – você pode usar itens durante o seu turno.\n \nEles ajudam muito num aperto, mas cuidado: os itens são de uso único!
+508	Algumas cartas têm modificadores especiais. Passe o cursor sobre cada uma para saber mais sobre como funcionam.\n \nVá em frente e arraste qualquer carta para o mapa para jogá-la!
+509	Use o ambiente a seu favor!\n \nEmpurrar inimigos contra obstáculos, outros inimigos ou as bordas do mapa causa dano extra.
+510	Você pode clicar com o botão direito nos inimigos para saber mais sobre eles, como se movem e como atacam.
+511	Os ataques deste inimigo podem lhe dar Queimadura!\n \nQuando você tem Queimadura, recebe dano ao jogar uma carta.\n \nClique com o botão direito neste inimigo para saber mais sobre Queimadura.
+512	Os ataques deste inimigo podem lhe dar Veneno!\n \nQuando você tem Veneno, recebe dano no início do seu turno.\n \nClique com o botão direito neste inimigo para saber mais sobre Veneno.
+513	Os ataques deste inimigo podem lhe dar Gosma!\n \nQuando você tem Gosma, sofre dano ao se mover.\n \nClique com o botão direito neste inimigo para saber mais sobre Gosma.
+514	Esta unidade aplica Atordoamento!\nQuando você tem Atordoamento, as cartas custam 1 PA a mais para jogar.\n \nVeja a dica desta unidade para ler mais sobre Atordoamento!
+515	Este inimigo usa ataques à distância. Ele precisa de linha de visão para escolher um alvo e ataca a primeira unidade naquela direção – tente não ficar no caminho!
+516	Este inimigo empurra seu alvo.\n \nUnidades sofrem 1 de dano quando são empurradas contra outras unidades, obstáculos ou bordas do mapa. A outra unidade ou obstáculo também recebe 1 de dano.
+517	Está quieto… Quieto demais.
+518	Derrote a Árvore Poderosa.
+519	A Árvore Poderosa
+520	Derrote a Mãe Musgo.
+521	A Mãe Musgo
+522	Derrote o Velho Joe.
+523	Velho Joe
+524	Mate <amount> inimigos!
+525	Mate <amount> inimigos
+526	(<tracker1>/<tracker2>)
+527	Destrua os altares malignos do Barão Samedi para enfraquecer seu poder.
+528	Destrua os altares de Samedi
+529	Destrua as instalações de fabricação de veneno de Samedi.
+530	Destrua o extrator de veneno
+531	Os espiões de Samedi estão por toda parte, mas não podemos deixá-los circular livremente.
+532	Mate o batedor de Samedi
+533	Eu sei, é mais um posto avançado do que qualquer outra coisa... mas mesmo assim!
+534	Proteja a Capela
+535	O moral vai sofrer se deixarmos este prédio emblemático cair.
+536	Proteja a Prefeitura
+537	Uma coisa é certa: vamos precisar de mais armas. E sem uma forja... Bom, melhor nem pensar.
+538	Proteja a Forja
+539	Não deixe os lacaios de Samedi derrubarem nossa guarnição!
+540	Proteja a guarnição
+541	Madeira é sempre bem-vinda!
+542	Proteja o Lenhador
+543	Não deixe os lacaios de Samedi destruírem o mercado!
+544	Proteja o mercado
+545	Não deixe os lacaios de Samedi destruírem a delegacia do xerife!
+546	Proteja a delegacia do xerife
+547	Proteger a Taverna é de extrema importância, por motivos óbvios.
+548	Proteja a Taverna
+549	Um dos nossos batedores caiu numa emboscada e está em pânico lá fora. Ajude-o!
+550	Proteja o batedor
+551	Garanta que essa carga de munição chegue até nós. Inteira.
+552	Proteja a munição
+553	Samedi capturou alguns dos nossos batedores. Resgate-os!
+554	Proteja os sapos
+555	Não deixe os lacaios de Samedi levarem nosso ouro.
+556	Proteja o ouro
+557	Proteja os ídolos vodu restantes dos lacaios de Samedi.
+558	Proteja os ídolos
+559	Não deixe os suprimentos de óleo serem desperdiçados.
+560	Proteja o óleo
+561	O estoque de óleo do esconderijo está baixo e as remessas vivem sumindo. Não podemos perder esta!
+562	Proteja a carga de Óleo
+563	Não deixe os lacaios de Samedi levarem nossa madeira.
+564	Proteja a madeira
+565	Proteja o houngan enquanto ele realiza seu ritual vodu.
+566	Proteja o ritual
+567	Conclua esta missão em menos de <tracker1> turnos!
+568	Conclua em menos de <tracker1> turnos
+569	(<tracker1> / <tracker2>)
+570	Proteja a munição
+571	Não dá para fazer uma rebelião sem munição. Recupere essas caixas!
+572	(Turno: <tracker1> / <tracker2>. Barricadas restantes: <tracker3>)
+574	Não há aguardente sem destilação, e não há destilação sem o nosso precioso equipamento!
+575	Este casebre minúsculo é um dos nossos postos avançados estratégicos. Não podemos deixá-lo cair!
+576	Proteja a Cabana do Caçador
+577	Samedi está espalhando sua corrupção neste exato momento. Liberte as ruínas das raízes invasoras antes do fim deste combate.
+578	Corte as raízes
+579	Há rumores sobre um grupo de insurgentes pegando em armas contra Samedi. Nestes tempos difíceis, é melhor ajudarmos uns aos outros!
+580	Ajude os insurgentes
+581	Queimadura causa 1 a mais de dano durante este combate.
+582	Inferno Ardente
+583	Mate todos os lacaios do Barão Samedi.
+584	Mate todos os inimigos
+586	Cartas de movimento custam 1 a mais para jogar durante este combate.
+587	Sementes do Mal
+589	Derrote a Árvore Poderosa
+590	(Atual: <tracker1>)
+591	O Barão Samedi aprisionou a alma deste pobre sapo em sua lanterna. A única luz que lhe resta é a raiva em seus olhos.
+592	Derrote o Velho Joe
+593	Nossos batedores encontraram um dos locais onde Samedi prepara suas poções. Destrua-o para ajudar a enfraquecer a influência dele!
+594	Destrua o Caldeirão de Veneno
+595	Não deixe o sapo morrer.
+596	Proteja o sapo
+597	(Turno: <tracker1> / <tracker2>)
+598	Nossos batedores usam este casebre como abrigo durante operações longas. Perdê-lo significaria o fim dessas missões de vigilância.
+599	Proteja o Posto de Apoio
+600	Um grupo de sapos corajosos está desafiando abertamente o Barão Samedi nas ruas. Não podemos abandoná-los!
+601	Proteja os manifestantes
+602	Um dos nossos aliados está usando magia para purificar o local da corrupção de Samedi. Não deixe que o ritual seja comprometido!
+603	Proteja o sacrifício
+604	Sobreviva até o fim do combate.
+605	Sobreviva
+606	(Turno <tracker1>/<tracker2>)
+607	Nossa última operação não saiu como esperado e alguns dos nossos rapazes caíram numa emboscada. Traga-os de volta!
+608	Proteja os sapos escondidos
+609	(<tracker1> / <tracker2>)
+611	A bruxa é uma forte aliada da causa. Suas poções e bênçãos são essenciais para a nossa sobrevivência!
+612	Proteja a Cabana da Bruxa
+613	Transforme sua Queimadura e seu Veneno em PA.
+614	Vai ver era só água do bayou o tempo todo?
+615	Água Benta
+616	Compre <draw> cartas.
+617	Um sapo sábio disse certa vez: o ataque é a melhor defesa.
+618	Vevê Amarrer
+619	Empurre uma unidade. Isso empurra você para trás.
+620	Cogner (verbo): "bater" em cajun. Tem uma piada escondida aqui em algum lugar...
+621	Vevê Cogner
+622	Compre suas cartas Grudentas. Se você comprou mais de <magic> cartas dessa forma, ganhe <block> de Bloqueio.
+623	Corneille (substantivo): palavra cajun para "corvo". Geralmente um mau presságio.
+624	Vevê Corneille
+625	Ganhe <strength> de Força e Estoque <stab>.
+626	Estoque <stab>.
+627	Couteau (substantivo): palavra cajun para "faca". No Bayou, também significa morte.
+628	Vevê Couteau
