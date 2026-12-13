@@ -35,7 +35,7 @@ prefix, terms, suffix = i2.parse(raw)
 
 pt = {}
 for path in sorted(glob.glob(os.path.join(i2.GAME, "PTBR", "pt", "*.tsv"))):
-    for n, line in enumerate(open(path, encoding="utf-8").read().split("\n"), 1):
+    for n, line in enumerate(open(path, encoding="utf-8").read().replace("\r", "").split("\n"), 1):
         if not line:
             continue
         idx, _, text = line.partition("\t")
